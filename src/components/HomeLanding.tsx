@@ -16,7 +16,7 @@ import styles from "./HomeLanding.module.css";
 const SAMPLE_NOTE =
   "Today in 9B science we did water filtration. Diya Nair explained how the filter worked. Aarav was good.";
 
-const FULL_PROTOTYPE_URL = "https://example.com";
+const FULL_PROTOTYPE_URL = "https://scalerxwisper-final-prototype-sikshasaar.onrender.com/";
 
 const WAVE_A =
   "M 0.0 60.0 L 6.0 59.1 L 12.0 56.6 L 18.0 53.5 L 24.0 51.2 L 30.0 50.9 L 36.0 53.5 L 42.0 58.9 L 48.0 66.4 L 54.0 74.4 L 60.0 81.1 L 66.0 84.4 L 72.0 82.2 L 78.0 74.3 L 84.0 63.8 L 90.0 52.5 L 96.0 42.6 L 102.0 36.1 L 108.0 34.0 L 114.0 36.9 L 120.0 44.1 L 126.0 54.3 L 132.0 65.7 L 138.0 75.9 L 144.0 83.1 L 150.0 86.0 L 156.0 83.9 L 162.0 77.4 L 168.0 67.5 L 174.0 56.2 L 180.0 45.7 L 186.0 37.8 L 192.0 34.9 L 198.0 38.2 L 204.0 45.0 L 210.0 53.4 L 216.0 61.2 L 222.0 66.9 L 228.0 69.7 L 234.0 69.5 L 240.0 67.2 L 246.0 64.0 L 252.0 61.3 L 258.0 60.0";
