@@ -1,0 +1,43 @@
+.list {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.card {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.card mark {
+  width: fit-content;
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.35rem;
+  background: #f3d7b0;
+  color: var(--ink);
+  font-weight: 750;
+}
+
+.card span,
+.empty {
+  color: var(--muted);
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.empty {
+  margin: 0 0 1rem;
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}

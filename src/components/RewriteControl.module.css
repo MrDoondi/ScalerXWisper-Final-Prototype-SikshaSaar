@@ -1,0 +1,86 @@
+.box {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.75rem;
+}
+
+.label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.input {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: #fffdfb;
+  color: inherit;
+  font: inherit;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+}
+
+.ask,
+.dismiss {
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.ask {
+  width: fit-content;
+  border: 0;
+  background: var(--green);
+  color: #fffdfb;
+  padding: 0.45rem 0.85rem;
+}
+
+.ask:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.dismiss {
+  border: 0;
+  background: transparent;
+  color: #8a4b32;
+  padding: 0;
+}
+
+.kicker {
+  margin: 0;
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.candidate,
+.saved,
+.failed {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.candidate {
+  color: var(--ink);
+}
+
+.saved {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.failed {
+  color: #8a4b32;
+}

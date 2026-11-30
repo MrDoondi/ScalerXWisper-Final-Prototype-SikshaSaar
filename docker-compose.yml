@@ -1,0 +1,15 @@
+services:
+  wisprxscaler:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DATA_DIR: /data
+      NODE_OPTIONS: --experimental-sqlite
+      WISPR_API_KEY: ${WISPR_API_KEY:-}
+      MODEL_API_KEY: ${MODEL_API_KEY:-}
+    volumes:
+      - wisprxscaler-data:/data
+
+volumes:
+  wisprxscaler-data:

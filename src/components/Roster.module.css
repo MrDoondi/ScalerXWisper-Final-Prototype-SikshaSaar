@@ -1,0 +1,117 @@
+.page {
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 1.4rem 1.25rem 2.5rem;
+  max-width: 36rem;
+  color: var(--ink);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-bottom: 1.4rem;
+}
+
+.nav {
+  display: flex;
+  gap: 0.9rem;
+}
+
+.back,
+.report {
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(2rem, 7vw, 2.7rem);
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  margin: 0.45rem 0 1.1rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.row {
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+  background: var(--card);
+  box-shadow: 0 10px 24px rgba(120, 86, 58, 0.05);
+  padding: 0.85rem 1rem 1rem;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 2.4rem 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.roll {
+  color: var(--green);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.name {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.report {
+  font-size: 0.92rem;
+}
+
+.notes {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+.note + .note {
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
+}
+
+.kind {
+  margin: 0;
+  color: var(--green-soft);
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.words {
+  margin: 0.25rem 0 0;
+  line-height: 1.45;
+}
+
+.quiet {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+}
+
+.back:focus-visible,
+.name:focus-visible,
+.report:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
